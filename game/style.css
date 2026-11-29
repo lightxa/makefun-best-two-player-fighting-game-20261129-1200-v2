@@ -1,0 +1,54 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #070b1a;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #dfe8ff;
+}
+
+#wrap {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0a1030;
+  border: 3px solid #2c3f7a;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(80, 200, 255, 0.25), 0 8px 30px rgba(0, 0, 0, 0.6);
+  touch-action: none;
+}
+
+#hud-help {
+  width: min(1280px, 96vw);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  justify-content: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #aebadd;
+  text-align: center;
+}
+
+#hud-help b { color: #ffe9a8; }
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

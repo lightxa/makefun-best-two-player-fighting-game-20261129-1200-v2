@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURORA CLIFF: 2 fighters, 6 moves each, 3 stages, best-of-3 rounds</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Aurora Cliff: a two player fighting game. Kestrel the falcon fights Bram the badger on a snowy cliff under the aurora."></canvas>
+  <div id="hud-help">
+    <span><b>P1 KESTREL</b> A/D move &middot; W jump &middot; S block &middot; F jab &middot; G swipe &middot; H sweep &middot; J rising wing &middot; K feather dart &middot; L skyfall special</span>
+    <span><b>P2 BRAM</b> &larr;/&rarr; move &middot; &uarr; jump &middot; &darr; block &middot; , jab &middot; . charge &middot; / slam &middot; M spin &middot; N boulder &middot; Enter avalanche special</span>
+    <span><b>1/2/3</b> stage &middot; <b>D</b> demo fight &middot; <b>R</b> rematch &middot; <b>Esc</b> menu</span>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
